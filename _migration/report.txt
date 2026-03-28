@@ -1,0 +1,28 @@
+﻿Migratie rapport
+================
+Datum: 03/28/2026 00:51:31
+Root URL: https://klusbedrijfrotterdam.nl/onsbedrijf.html
+Domein: klusbedrijfrotterdam.nl
+CMS/thema detectie: Unknown
+
+Sitemaps gevonden:
+- https://klusbedrijfrotterdam.nl/sitemap.xml
+
+Totaal HTML pagina's gemirrord: 6
+Totaal assets gedownload: 79
+  - images: 61
+  - js: 11
+  - css: 6
+  - fonts: 0
+  - other: 1
+
+Mislukte pagina-downloads: 0
+Mislukte asset-downloads: 4
+Herschreven bestanden: 6
+HTML verificatie geslaagd: 3/6
+
+Resterende externe online afhankelijkheden:
+- http://www.w3.org/TR/html4/loose.dtd
+- http://www.quickandeasywebbuilder.com
+
+Lokaal openen: start een static server in de projectmap, bijvoorbeeld via VS Code Live Server op ./index.html of de gewenste map/index.html.

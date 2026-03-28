@@ -1,0 +1,21 @@
+﻿{
+    "rootUrl":  "https://klusbedrijfrotterdam.nl/onsbedrijf.html",
+    "domain":  "klusbedrijfrotterdam.nl",
+    "detectedCmsTheme":  "Unknown",
+    "loadedCss":  [
+                      "www.klusbedrijfrotterdam.nl.css",
+                      "onsbedrijf.css"
+                  ],
+    "loadedJs":  [
+
+                 ],
+    "inlineStyleCount":  1,
+    "inlineScriptCount":  0,
+    "rootRelativeHintsFound":  [
+
+                               ],
+    "sitemapUrlsFound":  [
+                             "https://klusbedrijfrotterdam.nl/sitemap.xml"
+                         ],
+    "sitemapPageCount":  7
+}

@@ -1,0 +1,21 @@
+﻿{
+    "mirroredPages":  [
+                          "https://klusbedrijfrotterdam.nl/contact.html",
+                          "https://klusbedrijfrotterdam.nl/Diensten.html",
+                          "https://klusbedrijfrotterdam.nl/Energie.html",
+                          "https://klusbedrijfrotterdam.nl/index.html",
+                          "https://klusbedrijfrotterdam.nl/onsbedrijf.html",
+                          "https://klusbedrijfrotterdam.nl/projecten.html"
+                      ],
+    "failedPages":  [
+
+                    ],
+    "pageFileMap":  {
+                        "https://klusbedrijfrotterdam.nl/contact.html":  "c:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\contact\\index.html",
+                        "https://klusbedrijfrotterdam.nl/Diensten.html":  "c:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\Diensten\\index.html",
+                        "https://klusbedrijfrotterdam.nl/Energie.html":  "c:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\Energie\\index.html",
+                        "https://klusbedrijfrotterdam.nl/index.html":  "c:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\index\\index.html",
+                        "https://klusbedrijfrotterdam.nl/onsbedrijf.html":  "c:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\onsbedrijf\\index.html",
+                        "https://klusbedrijfrotterdam.nl/projecten.html":  "c:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\projecten\\index.html"
+                    }
+}

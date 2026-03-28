@@ -1,0 +1,134 @@
+div#container
+{
+   width: 1191px;
+   position: relative;
+   margin-top: 0px;
+   margin-left: auto;
+   margin-right: auto;
+   text-align: left;
+}
+body
+{
+   text-align: center;
+   margin: 0;
+   background-color: #FFFFFF;
+   background-image: url(images/squares-background.jpg);
+   background-attachment: fixed;
+   color: #000000;
+}
+#warmtebeeldcamaraImage1
+{
+   border-width: 0;
+}
+#wb_warmtebeeldcameraText1
+{
+   background-color: transparent;
+   border: 0px #C0C0C0 solid;
+   padding: 0;
+}
+#warmtebeeldcameraTabMenu1
+{
+   float: left;
+   width: 100%;
+   font-family: "Times New Roman";
+   font-size: 13px;
+   line-height: normal;
+}
+#warmtebeeldcameraTabMenu1 ul
+{
+   margin: 0;
+   padding: 10px 0px 3px 10px;
+   list-style: none;
+}
+#warmtebeeldcameraTabMenu1 li
+{
+   display: inline;
+   margin: 0;
+   padding: 0;
+}
+#warmtebeeldcameraTabMenu1 a
+{
+   float: left;
+   background: url("images/style29left.gif") no-repeat left top;
+   margin: 0;
+   padding: 0 0 0 4px;
+   text-decoration: none;
+}
+#warmtebeeldcameraTabMenu1 a span
+{
+   float: none;
+   display: block;
+   background: url("images/style29right.gif") no-repeat right top;
+   margin-right: 4px;
+   padding: 8px 68px 5px 10px;
+   color: #FFFFFF;
+   font-weight: normal;
+   text-decoration: none;
+}
+#warmtebeeldcameraTabMenu1 a:hover span
+{
+   background-position: 100% -42px;
+   color: #FFFFFF;
+   font-weight: bold;
+   font-style: normal;
+   text-decoration: none;
+}
+#warmtebeeldcameraTabMenu1 a:hover
+{
+   background-position: 0% -42px;
+}
+#warmtebeeldcameraTabMenu1 #active a
+{
+   background-position: 0% -84px;
+}
+#warmtebeeldcameraTabMenu1 #active a span
+{
+   background-position: 100% -84px;
+   color: #FFFFFF;
+   font-weight: bold;
+   text-decoration: none;
+}
+#warmtebeeldcameraRollOver1 a
+{
+   display: block;
+   position: relative;
+}
+#warmtebeeldcameraRollOver1 a img
+{
+   position: absolute;
+   z-index: 1;
+   border-width: 0px;
+}
+#warmtebeeldcameraRollOver1 span
+{
+   display: block;
+   height: 278px;
+   width: 386px;
+   position: absolute;
+   z-index: 2;
+}
+#warmtebeeldcameraPhotoGallery1
+{
+   border-spacing: 3px;
+   width: 100%;
+}
+#warmtebeeldcameraPhotoGallery1 .figure
+{
+   padding: 0px 0px 0px 0px;
+   text-align: center;
+   vertical-align: top;
+}
+#warmtebeeldcameraPhotoGallery1 .figure img
+{
+   border-width: 0;
+}
+#wb_warmtebeeldcameraText2
+{
+   background-color: transparent;
+   border: 0px #C0C0C0 solid;
+   padding: 0;
+}
+#warmtebeeldcameraImage2
+{
+   border: 0px #000000 solid;
+}

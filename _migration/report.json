@@ -1,0 +1,87 @@
+﻿{
+    "timestamp":  "2026-03-28T00:51:31",
+    "summary":  {
+                    "mirroredHtmlPages":  6,
+                    "downloadedAssetsTotal":  79,
+                    "downloadedAssetsByType":  {
+                                                   "image":  61,
+                                                   "other":  1,
+                                                   "css":  6,
+                                                   "js":  11,
+                                                   "font":  0
+                                               },
+                    "failedPageDownloads":  0,
+                    "failedAssetDownloads":  4,
+                    "rewrittenFiles":  6,
+                    "htmlFilesVerified":  6,
+                    "htmlFilesPassedVerification":  3
+                },
+    "failedPages":  [
+
+                    ],
+    "failedAssets":  [
+                         "https://klusbedrijfrotterdam.nl/Diensten.css",
+                         "https://klusbedrijfrotterdam.nl/images/Diensten_0008.png",
+                         "https://klusbedrijfrotterdam.nl/images/Diensten_0009.png",
+                         "https://klusbedrijfrotterdam.nl/www.klusbedrijfrotterdam.nl.css"
+                     ],
+    "rewrittenPaths":  [
+                           "C:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\contact\\index.html",
+                           "C:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\Diensten\\index.html",
+                           "C:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\Energie\\index.html",
+                           "C:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\index\\index.html",
+                           "C:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\onsbedrijf\\index.html",
+                           "C:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\projecten\\index.html"
+                       ],
+    "remainingAbsoluteDependenciesOnOwnDomain":  [
+
+                                                 ],
+    "externalDependencies":  [
+                                 "http://www.w3.org/TR/html4/loose.dtd",
+                                 "http://www.quickandeasywebbuilder.com"
+                             ],
+    "verification":  [
+                         {
+                             "file":  "C:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\contact\\index.html",
+                             "issues":  [
+                                            "Geen script-tag gevonden"
+                                        ],
+                             "passed":  false
+                         },
+                         {
+                             "file":  "C:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\Diensten\\index.html",
+                             "issues":  [
+                                            "Geen script-tag gevonden"
+                                        ],
+                             "passed":  false
+                         },
+                         {
+                             "file":  "C:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\Energie\\index.html",
+                             "issues":  [
+
+                                        ],
+                             "passed":  true
+                         },
+                         {
+                             "file":  "C:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\index\\index.html",
+                             "issues":  [
+
+                                        ],
+                             "passed":  true
+                         },
+                         {
+                             "file":  "C:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\onsbedrijf\\index.html",
+                             "issues":  [
+                                            "Geen script-tag gevonden"
+                                        ],
+                             "passed":  false
+                         },
+                         {
+                             "file":  "C:\\Users\\31621\\Desktop\\klussenbedrijfrotterdam\\projecten\\index.html",
+                             "issues":  [
+
+                                        ],
+                             "passed":  true
+                         }
+                     ]
+}
